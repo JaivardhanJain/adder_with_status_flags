@@ -1,0 +1,418 @@
+$date
+	Wed Dec 24 13:15:58 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module s_4_bit_cla_test $end
+$var wire 1 ! ZR $end
+$var wire 16 " Z [15:0] $end
+$var wire 1 # S $end
+$var wire 1 $ P $end
+$var wire 1 % O $end
+$var wire 1 & C $end
+$var reg 16 ' X [15:0] $end
+$var reg 16 ( Y [15:0] $end
+$scope module DUT $end
+$var wire 16 ) X [15:0] $end
+$var wire 16 * Y [15:0] $end
+$var wire 1 % overflow $end
+$var wire 1 ! zero $end
+$var wire 1 # sign $end
+$var wire 1 $ parity $end
+$var wire 1 & carry $end
+$var wire 16 + Z [15:0] $end
+$var wire 3 , C [3:1] $end
+$scope module adder0 $end
+$var wire 4 - A [3:0] $end
+$var wire 4 . B [3:0] $end
+$var wire 1 / Cin $end
+$var wire 1 0 Cout $end
+$var wire 1 1 c0 $end
+$var wire 1 2 c1 $end
+$var wire 1 3 c2 $end
+$var wire 1 4 c3 $end
+$var wire 1 5 g0 $end
+$var wire 1 6 g1 $end
+$var wire 1 7 g2 $end
+$var wire 1 8 g3 $end
+$var wire 1 9 ng0 $end
+$var wire 1 : ng1 $end
+$var wire 1 ; ng2 $end
+$var wire 1 < ng3 $end
+$var wire 1 = p0 $end
+$var wire 1 > p1 $end
+$var wire 1 ? p2 $end
+$var wire 1 @ p3 $end
+$var wire 4 A S [3:0] $end
+$upscope $end
+$scope module adder1 $end
+$var wire 4 B A [3:0] $end
+$var wire 4 C B [3:0] $end
+$var wire 1 D Cin $end
+$var wire 1 E Cout $end
+$var wire 1 F c0 $end
+$var wire 1 G c1 $end
+$var wire 1 H c2 $end
+$var wire 1 I c3 $end
+$var wire 1 J g0 $end
+$var wire 1 K g1 $end
+$var wire 1 L g2 $end
+$var wire 1 M g3 $end
+$var wire 1 N ng0 $end
+$var wire 1 O ng1 $end
+$var wire 1 P ng2 $end
+$var wire 1 Q ng3 $end
+$var wire 1 R p0 $end
+$var wire 1 S p1 $end
+$var wire 1 T p2 $end
+$var wire 1 U p3 $end
+$var wire 4 V S [3:0] $end
+$upscope $end
+$scope module adder2 $end
+$var wire 4 W A [3:0] $end
+$var wire 4 X B [3:0] $end
+$var wire 1 Y Cin $end
+$var wire 1 Z Cout $end
+$var wire 1 [ c0 $end
+$var wire 1 \ c1 $end
+$var wire 1 ] c2 $end
+$var wire 1 ^ c3 $end
+$var wire 1 _ g0 $end
+$var wire 1 ` g1 $end
+$var wire 1 a g2 $end
+$var wire 1 b g3 $end
+$var wire 1 c ng0 $end
+$var wire 1 d ng1 $end
+$var wire 1 e ng2 $end
+$var wire 1 f ng3 $end
+$var wire 1 g p0 $end
+$var wire 1 h p1 $end
+$var wire 1 i p2 $end
+$var wire 1 j p3 $end
+$var wire 4 k S [3:0] $end
+$upscope $end
+$scope module adder3 $end
+$var wire 4 l A [3:0] $end
+$var wire 4 m B [3:0] $end
+$var wire 1 n Cin $end
+$var wire 1 & Cout $end
+$var wire 1 o c0 $end
+$var wire 1 p c1 $end
+$var wire 1 q c2 $end
+$var wire 1 r c3 $end
+$var wire 1 s g0 $end
+$var wire 1 t g1 $end
+$var wire 1 u g2 $end
+$var wire 1 v g3 $end
+$var wire 1 w ng0 $end
+$var wire 1 x ng1 $end
+$var wire 1 y ng2 $end
+$var wire 1 z ng3 $end
+$var wire 1 { p0 $end
+$var wire 1 | p1 $end
+$var wire 1 } p2 $end
+$var wire 1 ~ p3 $end
+$var wire 4 !" S [3:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx !"
+x~
+x}
+x|
+x{
+xz
+xy
+xx
+xw
+xv
+xu
+xt
+xs
+xr
+xq
+xp
+xo
+xn
+bx m
+bx l
+bx k
+xj
+xi
+xh
+xg
+xf
+xe
+xd
+xc
+xb
+xa
+x`
+x_
+x^
+x]
+x\
+x[
+xZ
+xY
+bx X
+bx W
+bx V
+xU
+xT
+xS
+xR
+xQ
+xP
+xO
+xN
+xM
+xL
+xK
+xJ
+xI
+xH
+xG
+xF
+xE
+xD
+bx C
+bx B
+bx A
+x@
+x?
+x>
+x=
+x<
+x;
+x:
+x9
+x8
+x7
+x6
+x5
+x4
+x3
+x2
+01
+x0
+0/
+bx .
+bx -
+bx ,
+bx +
+bx *
+bx )
+bx (
+bx '
+x&
+x%
+x$
+x#
+bx "
+x!
+$end
+#5
+1$
+0o
+0n
+0Z
+0^
+0]
+0\
+b1111 k
+0[
+0Y
+0E
+0I
+0H
+0G
+b1111 V
+0F
+0D
+b0 ,
+00
+1%
+04
+03
+0#
+b0 !"
+02
+0p
+0q
+0r
+1&
+05
+06
+07
+08
+0!
+b111111111111 "
+b111111111111 +
+b1111 A
+0J
+0K
+0L
+0M
+0_
+0`
+0a
+0b
+0s
+0t
+0u
+1v
+1=
+1>
+1?
+1@
+19
+1:
+1;
+1<
+1R
+1S
+1T
+1U
+1N
+1O
+1P
+1Q
+1g
+1h
+1i
+1j
+1c
+1d
+1e
+1f
+0{
+0|
+0}
+0~
+1w
+1x
+1y
+0z
+b0 .
+b0 C
+b0 X
+b1000 m
+b1111 -
+b1111 B
+b1111 W
+b1000 l
+b1000000000000000 (
+b1000000000000000 *
+b1000111111111111 '
+b1000111111111111 )
+#10
+1!
+1r
+1q
+1p
+1o
+1n
+1Z
+1^
+1]
+1\
+b0 k
+1[
+1Y
+1E
+1I
+1H
+1G
+b0 V
+1F
+1D
+b111 ,
+10
+14
+13
+1&
+0#
+0%
+16
+0v
+b0 A
+1$
+b0 "
+b0 +
+b0 !"
+0>
+0:
+1~
+1z
+0=
+1{
+1|
+1}
+b10 .
+b0 m
+b1110 -
+b1111 l
+b10 (
+b10 *
+b1111111111111110 '
+b1111111111111110 )
+#15
+0&
+1#
+0r
+0q
+0p
+b1111 !"
+0o
+0n
+0Z
+0^
+0]
+0\
+b1111 k
+0[
+0Y
+0E
+0I
+0H
+0G
+b1111 V
+0F
+0D
+b0 ,
+00
+04
+03
+06
+1$
+0!
+b1111111111111111 "
+b1111111111111111 +
+b1111 A
+1=
+1>
+1:
+b101 .
+b101 C
+b101 X
+b101 m
+b1010 -
+b1010 B
+b1010 W
+b1010 l
+b101010101010101 (
+b101010101010101 *
+b1010101010101010 '
+b1010101010101010 )
+#20

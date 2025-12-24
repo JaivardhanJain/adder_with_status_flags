@@ -1,0 +1,109 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\va_math.vpi";
+S_0000026fb6dc69d0 .scope module, "adder_b_test" "adder_b_test" 2 1;
+ .timescale 0 0;
+v0000026fb6e16e70_0 .net "C", 0 0, L_0000026fb6e16f10;  1 drivers
+v0000026fb6e17ff0_0 .net "O", 0 0, L_0000026fb6dbb480;  1 drivers
+v0000026fb6e17cd0_0 .net "P", 0 0, L_0000026fb6e181d0;  1 drivers
+v0000026fb6e17230_0 .net "S", 0 0, L_0000026fb6e17870;  1 drivers
+v0000026fb6e17c30_0 .var "X", 15 0;
+v0000026fb6e172d0_0 .var "Y", 15 0;
+v0000026fb6e17730_0 .net "Z", 15 0, L_0000026fb6e184f0;  1 drivers
+v0000026fb6e17050_0 .net "ZR", 0 0, L_0000026fb6e174b0;  1 drivers
+S_0000026fb6dc6b60 .scope module, "DUT" "adder_b" 2 6, 3 1 0, S_0000026fb6dc69d0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 16 "X";
+    .port_info 1 /INPUT 16 "Y";
+    .port_info 2 /OUTPUT 16 "Z";
+    .port_info 3 /OUTPUT 1 "sign";
+    .port_info 4 /OUTPUT 1 "zero";
+    .port_info 5 /OUTPUT 1 "carry";
+    .port_info 6 /OUTPUT 1 "parity";
+    .port_info 7 /OUTPUT 1 "overflow";
+L_0000026fb6dbbaa0 .functor AND 1, L_0000026fb6e17690, L_0000026fb6e17550, C4<1>, C4<1>;
+L_0000026fb6dbbb10 .functor NOT 1, L_0000026fb6e186d0, C4<0>, C4<0>, C4<0>;
+L_0000026fb6dbb6b0 .functor AND 1, L_0000026fb6dbbaa0, L_0000026fb6dbbb10, C4<1>, C4<1>;
+L_0000026fb6dbb410 .functor NOT 1, L_0000026fb6e18450, C4<0>, C4<0>, C4<0>;
+L_0000026fb6dbb720 .functor NOT 1, L_0000026fb6e18630, C4<0>, C4<0>, C4<0>;
+L_0000026fb6dbb4f0 .functor AND 1, L_0000026fb6dbb410, L_0000026fb6dbb720, C4<1>, C4<1>;
+L_0000026fb6dbb8e0 .functor AND 1, L_0000026fb6dbb4f0, L_0000026fb6e16ab0, C4<1>, C4<1>;
+L_0000026fb6dbb480 .functor OR 1, L_0000026fb6dbb6b0, L_0000026fb6dbb8e0, C4<0>, C4<0>;
+v0000026fb6d7bdc0_0 .net "X", 15 0, v0000026fb6e17c30_0;  1 drivers
+v0000026fb6d7b320_0 .net "Y", 15 0, v0000026fb6e172d0_0;  1 drivers
+v0000026fb6d7b0a0_0 .net "Z", 15 0, L_0000026fb6e184f0;  alias, 1 drivers
+L_0000026fb6e188e0 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v0000026fb6d7b3c0_0 .net *"_ivl_10", 0 0, L_0000026fb6e188e0;  1 drivers
+v0000026fb6d7b460_0 .net *"_ivl_11", 16 0, L_0000026fb6e18130;  1 drivers
+v0000026fb6d7b8c0_0 .net *"_ivl_20", 0 0, L_0000026fb6e17690;  1 drivers
+v0000026fb6d7b960_0 .net *"_ivl_22", 0 0, L_0000026fb6e17550;  1 drivers
+v0000026fb6e17d70_0 .net *"_ivl_23", 0 0, L_0000026fb6dbbaa0;  1 drivers
+v0000026fb6e17a50_0 .net *"_ivl_26", 0 0, L_0000026fb6e186d0;  1 drivers
+v0000026fb6e168d0_0 .net *"_ivl_27", 0 0, L_0000026fb6dbbb10;  1 drivers
+v0000026fb6e17370_0 .net *"_ivl_29", 0 0, L_0000026fb6dbb6b0;  1 drivers
+v0000026fb6e170f0_0 .net *"_ivl_3", 16 0, L_0000026fb6e177d0;  1 drivers
+v0000026fb6e17e10_0 .net *"_ivl_32", 0 0, L_0000026fb6e18450;  1 drivers
+v0000026fb6e16970_0 .net *"_ivl_33", 0 0, L_0000026fb6dbb410;  1 drivers
+v0000026fb6e17f50_0 .net *"_ivl_36", 0 0, L_0000026fb6e18630;  1 drivers
+v0000026fb6e183b0_0 .net *"_ivl_37", 0 0, L_0000026fb6dbb720;  1 drivers
+v0000026fb6e16a10_0 .net *"_ivl_39", 0 0, L_0000026fb6dbb4f0;  1 drivers
+v0000026fb6e17eb0_0 .net *"_ivl_42", 0 0, L_0000026fb6e16ab0;  1 drivers
+v0000026fb6e175f0_0 .net *"_ivl_43", 0 0, L_0000026fb6dbb8e0;  1 drivers
+L_0000026fb6e18898 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v0000026fb6e17af0_0 .net *"_ivl_6", 0 0, L_0000026fb6e18898;  1 drivers
+v0000026fb6e17b90_0 .net *"_ivl_7", 16 0, L_0000026fb6e18090;  1 drivers
+v0000026fb6e18310_0 .net "carry", 0 0, L_0000026fb6e16f10;  alias, 1 drivers
+v0000026fb6e17410_0 .net "overflow", 0 0, L_0000026fb6dbb480;  alias, 1 drivers
+v0000026fb6e18590_0 .net "parity", 0 0, L_0000026fb6e181d0;  alias, 1 drivers
+v0000026fb6e17190_0 .net "sign", 0 0, L_0000026fb6e17870;  alias, 1 drivers
+v0000026fb6e16fb0_0 .net "zero", 0 0, L_0000026fb6e174b0;  alias, 1 drivers
+L_0000026fb6e16f10 .part L_0000026fb6e18130, 16, 1;
+L_0000026fb6e184f0 .part L_0000026fb6e18130, 0, 16;
+L_0000026fb6e177d0 .concat [ 16 1 0 0], v0000026fb6e17c30_0, L_0000026fb6e18898;
+L_0000026fb6e18090 .concat [ 16 1 0 0], v0000026fb6e172d0_0, L_0000026fb6e188e0;
+L_0000026fb6e18130 .arith/sum 17, L_0000026fb6e177d0, L_0000026fb6e18090;
+L_0000026fb6e17870 .part L_0000026fb6e184f0, 15, 1;
+L_0000026fb6e174b0 .reduce/nor L_0000026fb6e184f0;
+L_0000026fb6e181d0 .reduce/xnor L_0000026fb6e184f0;
+L_0000026fb6e17690 .part v0000026fb6e17c30_0, 15, 1;
+L_0000026fb6e17550 .part v0000026fb6e172d0_0, 15, 1;
+L_0000026fb6e186d0 .part L_0000026fb6e184f0, 15, 1;
+L_0000026fb6e18450 .part v0000026fb6e17c30_0, 15, 1;
+L_0000026fb6e18630 .part v0000026fb6e172d0_0, 15, 1;
+L_0000026fb6e16ab0 .part L_0000026fb6e184f0, 15, 1;
+    .scope S_0000026fb6dc69d0;
+T_0 ;
+    %vpi_call 2 10 "$dumpfile", "adder_b_test.vcd" {0 0 0};
+    %vpi_call 2 11 "$dumpvars", 32'sb00000000000000000000000000000000, S_0000026fb6dc69d0 {0 0 0};
+    %vpi_call 2 13 "$monitor", $time, " X=%h, Y=%h, Z=%h, S=%b, ZR=%b, C=%b, P=%b, O=%b", v0000026fb6e17c30_0, v0000026fb6e172d0_0, v0000026fb6e17730_0, v0000026fb6e17230_0, v0000026fb6e17050_0, v0000026fb6e16e70_0, v0000026fb6e17cd0_0, v0000026fb6e17ff0_0 {0 0 0};
+    %delay 5, 0;
+    %pushi/vec4 36863, 0, 16;
+    %store/vec4 v0000026fb6e17c30_0, 0, 16;
+    %pushi/vec4 32768, 0, 16;
+    %store/vec4 v0000026fb6e172d0_0, 0, 16;
+    %delay 5, 0;
+    %pushi/vec4 65534, 0, 16;
+    %store/vec4 v0000026fb6e17c30_0, 0, 16;
+    %pushi/vec4 2, 0, 16;
+    %store/vec4 v0000026fb6e172d0_0, 0, 16;
+    %delay 5, 0;
+    %pushi/vec4 43690, 0, 16;
+    %store/vec4 v0000026fb6e17c30_0, 0, 16;
+    %pushi/vec4 21845, 0, 16;
+    %store/vec4 v0000026fb6e172d0_0, 0, 16;
+    %delay 5, 0;
+    %vpi_call 2 18 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "adder_test.v";
+    "adder_b.v";

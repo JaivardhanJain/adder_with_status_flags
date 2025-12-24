@@ -1,0 +1,183 @@
+$date
+	Tue Dec 23 19:55:54 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module s_16_bit_adder_test $end
+$var wire 1 ! ZR $end
+$var wire 16 " Z [15:0] $end
+$var wire 1 # S $end
+$var wire 1 $ P $end
+$var wire 1 % O $end
+$var wire 1 & C $end
+$var reg 16 ' X [15:0] $end
+$var reg 16 ( Y [15:0] $end
+$scope module DUT $end
+$var wire 16 ) X [15:0] $end
+$var wire 16 * Y [15:0] $end
+$var wire 1 % overflow $end
+$var wire 1 ! zero $end
+$var wire 1 # sign $end
+$var wire 1 $ parity $end
+$var wire 1 & carry $end
+$var wire 16 + Z [15:0] $end
+$var wire 3 , C [3:1] $end
+$scope module adder0 $end
+$var wire 4 - A [3:0] $end
+$var wire 4 . B [3:0] $end
+$var wire 1 / Cin $end
+$var wire 4 0 S [3:0] $end
+$var wire 1 1 Cout $end
+$upscope $end
+$scope module adder1 $end
+$var wire 4 2 A [3:0] $end
+$var wire 4 3 B [3:0] $end
+$var wire 1 4 Cin $end
+$var wire 4 5 S [3:0] $end
+$var wire 1 6 Cout $end
+$upscope $end
+$scope module adder2 $end
+$var wire 4 7 A [3:0] $end
+$var wire 4 8 B [3:0] $end
+$var wire 1 9 Cin $end
+$var wire 4 : S [3:0] $end
+$var wire 1 ; Cout $end
+$upscope $end
+$scope module adder3 $end
+$var wire 4 < A [3:0] $end
+$var wire 4 = B [3:0] $end
+$var wire 1 > Cin $end
+$var wire 4 ? S [3:0] $end
+$var wire 1 & Cout $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx ?
+x>
+bx =
+bx <
+x;
+bx :
+x9
+bx 8
+bx 7
+x6
+bx 5
+x4
+bx 3
+bx 2
+x1
+bx 0
+0/
+bx .
+bx -
+bx ,
+bx +
+bx *
+bx )
+bx (
+bx '
+x&
+x%
+x$
+x#
+bx "
+x!
+$end
+#5
+1%
+0#
+1$
+b0 ?
+1&
+0>
+b1111 :
+0;
+09
+b1111 5
+06
+04
+0!
+b111111111111 "
+b111111111111 +
+b1111 0
+b0 ,
+01
+b0 .
+b0 3
+b0 8
+b1000 =
+b1111 -
+b1111 2
+b1111 7
+b1000 <
+b1000000000000000 (
+b1000000000000000 *
+b1000111111111111 '
+b1000111111111111 )
+#10
+1!
+1>
+b0 :
+1;
+19
+0%
+b0 5
+16
+14
+0#
+b111 ,
+11
+1&
+b0 0
+b0 "
+b0 +
+b0 ?
+b10 .
+b0 =
+b1110 -
+b1111 <
+b10 (
+b10 *
+b1111111111111110 '
+b1111111111111110 )
+#15
+1#
+b1111 ?
+0&
+0>
+b1111 :
+0;
+09
+b1111 5
+06
+04
+0!
+b1111111111111111 "
+b1111111111111111 +
+b1111 0
+b0 ,
+01
+b101 .
+b101 3
+b101 8
+b101 =
+b1010 -
+b1010 2
+b1010 7
+b1010 <
+b101010101010101 (
+b101010101010101 *
+b1010101010101010 '
+b1010101010101010 )
+#20
